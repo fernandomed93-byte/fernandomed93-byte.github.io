@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds",
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.fer10fer.financas_2026",
+      "sha256_cert_fingerprints": [
+        "9F:D2:72:D3:49:A7:94:FB:EF:3D:56:28:B2:A3:94:4E:09:11:3A:7D:DB:AD:8E:52:93:F8:EA:D2:9A:B1:B4:7E",
+        "A4:39:40:9F:30:0A:E9:70:A0:DD:C4:36:66:C4:65:99:93:43:39:C0:8C:AF:E9:9E:48:16:D3:AF:77:AE:83:0C"
+      ]
+    }
+  }
+]
